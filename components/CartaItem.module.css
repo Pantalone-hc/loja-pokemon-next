@@ -1,0 +1,50 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--papel);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  overflow: hidden;
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(29, 33, 51, 0.12);
+}
+
+.foto {
+  position: relative;
+  aspect-ratio: 0.9;
+  background: #fff;
+}
+
+.foto img {
+  object-fit: cover;
+}
+
+.info {
+  padding: 14px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.preco {
+  margin-top: auto;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.aviso {
+  color: var(--vermelho);
+  font-size: 0.8rem;
+}

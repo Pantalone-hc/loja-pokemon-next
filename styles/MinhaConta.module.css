@@ -1,0 +1,68 @@
+.pagina {
+  max-width: 820px;
+  padding-top: 40px;
+}
+
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.topo p {
+  margin: 0;
+  color: var(--tinta-suave);
+}
+
+.sair {
+  font: inherit;
+  background: none;
+  border: 1px solid var(--tinta);
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.sair:hover {
+  background: var(--tinta);
+  color: #fff;
+}
+
+.vazio {
+  color: var(--tinta-suave);
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.lista li {
+  background: var(--papel);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 14px 18px;
+}
+
+.lista a {
+  font-weight: 500;
+}
+
+.lista time {
+  margin-left: 12px;
+  font-family: "Space Mono", monospace;
+  font-size: 0.78rem;
+  color: var(--tinta-suave);
+}
+
+.lista p {
+  margin: 6px 0 0;
+}

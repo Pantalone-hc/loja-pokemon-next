@@ -1,0 +1,100 @@
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 20px;
+  background: var(--papel);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 28px;
+}
+
+.form.coluna {
+  grid-template-columns: 1fr;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inteiro {
+  grid-column: 1 / -1;
+}
+
+.campo label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background: #fff;
+  width: 100%;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: 2px solid var(--amarelo);
+  border-color: var(--tinta);
+}
+
+.campo [aria-invalid="true"] {
+  border-color: var(--vermelho);
+}
+
+.erro {
+  color: var(--vermelho);
+  font-size: 0.8rem;
+}
+
+.dica {
+  color: var(--tinta-suave);
+  font-size: 0.8rem;
+}
+
+.botao {
+  justify-self: start;
+  background: var(--vermelho);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 28px;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.botao:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.aviso {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background: #f8dcd8;
+}
+
+.aviso.ok {
+  background: #dff0d8;
+}
+
+@media (max-width: 640px) {
+  .form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .botao {
+    justify-self: stretch;
+  }
+}

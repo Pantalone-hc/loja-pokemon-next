@@ -1,0 +1,25 @@
+.estreita {
+  max-width: 520px;
+  padding-top: 40px;
+}
+
+.media {
+  max-width: 760px;
+  padding-top: 40px;
+}
+
+.intro {
+  color: var(--tinta-suave);
+  margin-bottom: 28px;
+}
+
+.rodapeForm {
+  margin-top: 18px;
+  font-size: 0.95rem;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}

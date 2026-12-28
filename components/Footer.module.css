@@ -1,0 +1,35 @@
+.rodape {
+  margin-top: 80px;
+  padding: 40px 0 28px;
+  border-top: 1px solid var(--borda);
+  font-size: 0.9rem;
+  color: var(--tinta-suave);
+}
+
+.colunas {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+}
+
+.rodape h4 {
+  margin: 0 0 8px;
+  color: var(--tinta);
+}
+
+.rodape p {
+  margin: 0 0 4px;
+}
+
+.rodape small {
+  display: block;
+  margin-top: 32px;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .colunas {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

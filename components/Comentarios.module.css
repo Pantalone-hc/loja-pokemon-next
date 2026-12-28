@@ -1,0 +1,59 @@
+.secao {
+  margin-top: 56px;
+  max-width: 760px;
+}
+
+.form {
+  margin-bottom: 24px;
+}
+
+.convite {
+  background: var(--papel);
+  border: 1px dashed var(--borda);
+  border-radius: var(--raio);
+  padding: 16px 18px;
+}
+
+.status {
+  color: var(--tinta-suave);
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista li {
+  border-top: 1px solid var(--borda);
+  padding: 14px 0;
+}
+
+.cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.cabecalho time {
+  font-family: "Space Mono", monospace;
+  font-size: 0.78rem;
+  color: var(--tinta-suave);
+}
+
+.apagar {
+  margin-left: auto;
+  background: none;
+  border: 0;
+  color: var(--vermelho);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.lista p {
+  margin: 4px 0 0;
+  white-space: pre-line;
+}

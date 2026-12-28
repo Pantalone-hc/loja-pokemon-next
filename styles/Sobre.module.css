@@ -1,0 +1,29 @@
+.texto {
+  max-width: 720px;
+  padding-top: 40px;
+  font-size: 1.05rem;
+}
+
+.texto h2 {
+  margin-top: 36px;
+  font-size: 1.3rem;
+}
+
+.estados {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.estados li {
+  background: var(--papel);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.estados strong {
+  font-family: "Space Mono", monospace;
+  margin-right: 8px;
+}

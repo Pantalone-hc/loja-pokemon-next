@@ -1,0 +1,78 @@
+.artigo {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 48px;
+  padding-top: 32px;
+}
+
+.foto {
+  border-radius: var(--raio);
+  overflow: hidden;
+  border: 1px solid var(--borda);
+  align-self: start;
+  background: #fff;
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.voltar {
+  font-size: 0.9rem;
+  color: var(--tinta-suave);
+}
+
+.artigo h1 {
+  margin-top: 12px;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.preco {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 4px 0 20px;
+}
+
+.detalhes {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 20px;
+  padding: 16px 0;
+  margin: 0 0 20px;
+  border-top: 1px solid var(--borda);
+  border-bottom: 1px solid var(--borda);
+  font-size: 0.95rem;
+}
+
+.detalhes dt {
+  color: var(--tinta-suave);
+}
+
+.detalhes dd {
+  margin: 0;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--vermelho);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .artigo {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .foto {
+    max-width: 360px;
+    width: 100%;
+    justify-self: center;
+  }
+}
